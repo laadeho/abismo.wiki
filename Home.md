@@ -1,0 +1,19 @@
+Abismo / / Próximo es un proyecto multimedia a cargo de Eduardo H. Obieta (EHO) y Aimée Theriot. El proyecto pretende poner en cuestión aspectos como la inmediatez, la frivolidad y la anonimidad que traen consigo los medios digitales en las relaciones interpersonales. La idea es utilizar la tecnología como una herramienta que vaya más allá de un encuentro superficial, y se convierta en un evento de proximidad en donde se reconozca la parte más humana y vulnerable de los participantes y se genere un espacio de creación e interacción por medio de las artes. 
+
+El proyecto está sustentado en ideas como las de Emmanuel Levinas quien comenta que el encuentro cara a cara—el encuentro con el Otro—es un fenómeno en el cual la proximidad y la distancia del Otro son percibidas profundamente. Tomando también como fuente a Slavoj Zizek, quien sostiene que sitios como Tinder “ofrecen el amor sin la caída, sin la parte impredecible y traumática del encuentro (...), cada vez estamos más temerosos de estos encuentros; queremos la cosa, sin el precio que debemos de pagar por ella.” Abismo // Próximo busca ser un espacio para encuentros entre personas que no se conocen, utilizando la web como punto de partida para la planeación de estos encuentros, y posteriormente citando a las personas en un espacio y tiempo específico con el objetivo de crear una pieza multimedia a partir de los datos biológicos de los participantes. 
+
+Sobre estas líneas, Aimée Y Eduardo quieren invitar a la comunidad en general a participar activamente dentro del proyecto. La participación de los interesados será una parte fundamental del proyecto. La idea será acudir a una sesión de registro en donde estará la instalación audiovisual en la que están trabajando. En esta sesión el trabajo del participante será sentarse mientras diversos sensores biométricos recopilan datos que son convertidos en material audiovisual. Al mismo tiempo, otra persona, idealmente participantes que no se conozcan entre sí, estará al otro lado de la instalación, y sus datos también generarán el ambiente audiovisual. Así, esta será una colaboración puesta en marcha por los creadores del proyecto, pero realizada en vivo por dos extraños quienes se reúnen por primera vez en cierto espacio y tiempo para crear sonidos y visuales con los impulsos involuntarios de su cuerpo: Ondas cerebrales (EEG), pulsos cardíacos, galvanicidad de la piel. 
+
+El período de registro para participar en el proyecto iniciará a finales del mes de Mayo a través de su página web www.abismo.cc los invitamos a seguir al proyecto en redes para estar al tanto de las noticias, el avance del mismo y la fecha oficial de inicio de registro https://www.facebook.com/abismoproximo/
+
+¿Cómo funcionará el proyecto?
+
+    La primera fase consiste en hacer una invitación abierta a la comunidad para ser participantes del proyecto. Los participantes serán seleccionados en base a 4 criterios fundamentales.
+
+1. Orden: Se dará prioridad a las solicitudes en orden cronológico.
+2. Edad: Sólo podrán participar personas mayores de edad.
+3. Diversidad: Buscaremos incluir a personas diversas en cuanto a género, edad, estado civil, ubicación geográfica, etc.
+4. Horarios: Cada participante seleccionará sus fechas de disponibilidad para ser parte del proyecto.
+
+    La segunda fase será el levantamiento de datos, en esta instancia, los participantes acudirán en parejas, en cierta fecha y hora al espacio en donde estará la instalación multimedia. Durante 15 minutos, cada pareja se sentará en silencio, frente a una pantalla que lo separa del otro, mientras diversos instrumentos de medición biológica recopilan sus datos (pulsos cardiacos, galvanicidad de la piel, EEG, etc.)
+Estos encuentros y los datos que generen serán usados para producir sonido y video, mismo que será albergado en esta página de internet.
